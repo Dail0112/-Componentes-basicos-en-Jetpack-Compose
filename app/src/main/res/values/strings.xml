@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PracticaJetpackCompose</string>
+    <string name="greeting">Hola %1$s!</string>
+</resources>
